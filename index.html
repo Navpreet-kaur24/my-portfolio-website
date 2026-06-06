@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navpreet Kaur | AIML Portfolio</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio of Navpreet Kaur - AIML Student, Future AI Engineer, and Tech Explorer. Specializing in Machine Learning, Web Development, Generative AI, and RAG Systems.">
+    <meta name="keywords" content="Navpreet Kaur, AIML, Artificial Intelligence, Machine Learning, Portfolio, Web Development, Future AI Engineer, Tech Explorer">
+    <meta name="author" content="Navpreet Kaur">
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Navpreet Kaur | AIML Portfolio">
+    <meta property="og:description" content="Portfolio of Navpreet Kaur - AIML Student & Future AI Engineer. Exploring the future of AI, Web Development, and Innovation.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;600;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Particle Canvas Background -->
+    <canvas id="neuralCanvas"></canvas>
+
+    <!-- Futuristic Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="logo-accent">&lt;</span>NK<span class="logo-accent">.AI/&gt;</span>
+            </div>
+            <div class="terminal-loader">
+                <div class="terminal-line" id="termLine1">Initializing core systems...</div>
+                <div class="terminal-line" id="termLine2">Loading neural weights...</div>
+                <div class="terminal-line" id="termLine3">Establishing matrix connections...</div>
+                <div class="terminal-line" id="termLine4">Ready. Welcoming user...</div>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar-fill" id="preloaderProgress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="glass-header">
+        <div class="header-container">
+            <a href="#" class="logo" id="navLogo">
+                <span class="logo-brackets">[</span>Navpreet<span class="logo-dot">.</span>Kaur<span class="logo-brackets">]</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#timeline" class="nav-link">Journey</a></li>
+                    <li><a href="#creative" class="nav-link">Creativity</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a href="#contact" class="btn btn-primary nav-cta">Get in Touch</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle mobile menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-grid-overlay"></div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="badge-container scroll-reveal-fade">
+                        <span class="futuristic-badge">STATUS: ACTIVE // AI RESEARCHER</span>
+                    </div>
+                    <h1 class="hero-title scroll-reveal-fade">
+                        Hi, I'm <span class="gradient-text text-glow">Navpreet Kaur</span>
+                    </h1>
+                    <div class="typewriter-container scroll-reveal-fade">
+                        <span class="terminal-prompt">$</span> <span id="typewriterText"></span><span class="cursor">|</span>
+                    </div>
+                    <p class="hero-intro scroll-reveal-fade">
+                        An AIML Student and future AI Engineer passionate about pioneering technology, machine learning systems, full-stack web development, and digital entrepreneurship. Bridging code, innovation, and creative storytelling.
+                    </p>
+                    <div class="hero-ctas scroll-reveal-fade">
+                        <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-code-branch"></i> View Projects</a>
+                        <a href="#contact" class="btn btn-secondary"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+                        <button id="downloadResumeBtn" class="btn btn-tertiary"><i class="fa-solid fa-file-pdf"></i> Download Resume</button>
+                    </div>
+                </div>
+                
+                <div class="hero-visual scroll-reveal-fade">
+                    <div class="futuristic-card profile-mesh">
+                        <div class="card-glow"></div>
+                        <div class="mesh-container">
+                            <!-- SVG Neural Node Net Representation -->
+                            <svg viewBox="0 0 400 400" class="neon-mesh">
+                                <circle cx="200" cy="200" r="100" class="mesh-circle-outer"></circle>
+                                <circle cx="200" cy="200" r="60" class="mesh-circle-inner"></circle>
+                                <g class="mesh-nodes">
+                                    <circle cx="200" cy="100" r="6" class="node-pulse"></circle>
+                                    <circle cx="300" cy="200" r="6" class="node-pulse" style="animation-delay: 0.5s;"></circle>
+                                    <circle cx="200" cy="300" r="6" class="node-pulse" style="animation-delay: 1s;"></circle>
+                                    <circle cx="100" cy="200" r="6" class="node-pulse" style="animation-delay: 1.5s;"></circle>
+                                    <circle cx="200" cy="200" r="8" class="node-center"></circle>
+                                </g>
+                                <path d="M200 100 L200 200 M300 200 L200 200 M200 300 L200 200 M100 200 L200 200" class="mesh-lines"></path>
+                                <path d="M200 100 L300 200 L200 300 L100 200 Z" class="mesh-lines-outer"></path>
+                            </svg>
+                        </div>
+                        <div class="profile-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">99%</span>
+                                <span class="stat-label">Neural Affinity</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">12+</span>
+                                <span class="stat-label">AI Projects</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">100k+</span>
+                                <span class="stat-label">Tokens Coded</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-down-indicator">
+                <a href="#about" aria-label="Scroll to About Section">
+                    <span class="mouse-icon">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="arrow-down"></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal-fade">
+                    <h2 class="section-title"><span class="logo-accent">//</span> About Me</h2>
+                    <p class="section-subtitle">Decrypting the developer background</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text-container scroll-reveal-fade">
+                        <h3 class="gradient-text">Fusing Intelligence & Creativity</h3>
+                        <p>
+                            I am a student specializing in <strong>Artificial Intelligence & Machine Learning (AIML)</strong>. My tech journey is driven by an intense curiosity to understand how intelligent algorithms can solve complex real-world problems and shape the future of human-machine interaction.
+                        </p>
+                        <p>
+                            Beyond training neural models, I love building modern, elegant websites, staying updated with emerging tech trends, and exploring <strong>entrepreneurship</strong>. I believe that tech alone is powerful, but when coupled with storytelling and business innovation, it has the power to redefine industries and change lives.
+                        </p>
+                        <p>
+                            I embrace <strong>continuous learning</strong> as a core philosophy. The AI space evolves daily, and I'm dedicated to staying at the absolute frontier, experimenting with Generative AI, building agents, and designing full-stack applications.
+                        </p>
+                        
+                        <div class="interests-tags">
+                            <span class="interest-tag"><i class="fa-solid fa-brain"></i> Neural Nets</span>
+                            <span class="interest-tag"><i class="fa-solid fa-code"></i> Web Dev</span>
+                            <span class="interest-tag"><i class="fa-solid fa-lightbulb"></i> Startup Ideas</span>
+                            <span class="interest-tag"><i class="fa-solid fa-book-open"></i> Storytelling</span>
+                            <span class="interest-tag"><i class="fa-solid fa-chart-line"></i> Tech Trends</span>
+                        </div>
+                    </div>
+                    
+                    <div class="about-sys-specs scroll-reveal-fade">
+                        <div class="futuristic-card specs-card">
+                            <div class="specs-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <span class="terminal-title">system_info.sh</span>
+                            </div>
+                            <div class="specs-body font-code">
+                                <p><span class="spec-prompt">navpreet@aurora:~$</span> neofetch</p>
+                                <div class="neofetch-output">
+                                    <div class="neofetch-logo">
+                                        <i class="fa-solid fa-robot"></i>
+                                    </div>
+                                    <div class="neofetch-details">
+                                        <p><span class="spec-label">User:</span> Navpreet Kaur</p>
+                                        <p><span class="spec-label">Role:</span> AIML Student / Future AI Eng</p>
+                                        <p><span class="spec-label">Status:</span> Operational (Peak Focus)</p>
+                                        <p><span class="spec-label">Coffee:</span> Optimal (87%)</p>
+                                        <p><span class="spec-label">Main OS:</span> Linux Mint / Windows 11</p>
+                                        <p><span class="spec-label">Editor:</span> VS Code / Cursor</p>
+                                        <p><span class="spec-label">Core Passion:</span> AI Agents & RAG Architecture</p>
+                                    </div>
+                                </div>
+                                <div class="terminal-bottom-stats">
+                                    <div class="sys-bar">
+                                        <span>CPU:</span>
+                                        <div class="progress-bar-container mini">
+                                            <div class="progress-bar-fill" style="width: 82%;"></div>
+                                        </div>
+                                    </div>
+                                    <div class="sys-bar">
+                                        <span>RAM:</span>
+                                        <div class="progress-bar-container mini">
+                                            <div class="progress-bar-fill" style="width: 65%;"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-padding section-alt">
+            <div class="container">
+                <div class="section-header scroll-reveal-fade">
+                    <h2 class="section-title"><span class="logo-accent">//</span> Technology Stack</h2>
+                    <p class="section-subtitle">My cognitive matrix capabilities</p>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Python -->
+                    <div class="futuristic-card skill-card scroll-reveal-fade">
+                        <div class="skill-icon-wrapper color-python">
+                            <i class="fa-brands fa-python"></i>
+                        </div>
+                        <h3>Python</h3>
+                        <p>Core programming language for data structures, machine learning, data science, and agent development.</p>
+                        <div class="skill-level-container">
+                            <div class="skill-level-header">
+                                <span>Proficiency</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill skill-progress" data-level="90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- JavaScript -->
+                    <div class="futuristic-card skill-card scroll-reveal-fade">
+                        <div class="skill-icon-wrapper color-js">
+                            <i class="fa-brands fa-square-js"></i>
+                        </div>
+                        <h3>JavaScript</h3>
+                        <p>Powering dynamic layouts, interactive UI elements, browser-based tools, and backend server APIs.</p>
+                        <div class="skill-level-container">
+                            <div class="skill-level-header">
+                                <span>Proficiency</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill skill-progress" data-level="85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Generative AI -->
+                    <div class="futuristic-card skill-card scroll-reveal-fade">
+                        <div class="skill-icon-wrapper color-genai">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3>Generative AI</h3>
+                        <p>Prompt engineering, fine-tuning LLMs, integrating APIs, stable diffusion, and intelligent automation workflows.</p>
+                        <div class="skill-level-container">
+                            <div class="skill-level-header">
+                                <span>Proficiency</span>
+                                <span>88%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill skill-progress" data-level="88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- RAG Systems -->
+                    <div class="futuristic-card skill-card scroll-reveal-fade">
+                        <div class="skill-icon-wrapper color-rag">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                        <h3>RAG Systems</h3>
+                        <p>Retrieval-Augmented Generation using LangChain, LlamaIndex, Vector Databases (Pinecone, ChromaDB), and chunking optimization.</p>
+                        <div class="skill-level-container">
+                            <div class="skill-level-header">
+                                <span>Proficiency</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill skill-progress" data-level="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- AI Tools -->
+                    <div class="futuristic-card skill-card scroll-reveal-fade">
+                        <div class="skill-icon-wrapper color-tools">
+                            <i class="fa-solid fa-gears"></i>
+                        </div>
+                        <h3>AI Development Tools</h3>
+                        <p>Leveraging Cursor, Hugging Face Hub, Ollama, GitHub Copilot, and Weights & Biases for rapid, modern AI prototyping.</p>
+                        <div class="skill-level-container">
+                            <div class="skill-level-header">
+                                <span>Proficiency</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill skill-progress" data-level="85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Problem Solving -->
+                    <div class="futuristic-card skill-card scroll-reveal-fade">
+                        <div class="skill-icon-wrapper color-problem">
+                            <i class="fa-solid fa-puzzle-piece"></i>
+                        </div>
+                        <h3>Problem Solving</h3>
+                        <p>Data Structures and Algorithms expertise, system analysis, debugging skills, and computational thinking.</p>
+                        <div class="skill-level-container">
+                            <div class="skill-level-header">
+                                <span>Proficiency</span>
+                                <span>82%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill skill-progress" data-level="82%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal-fade">
+                    <h2 class="section-title"><span class="logo-accent">//</span> Featured Projects</h2>
+                    <p class="section-subtitle">Real-world AI deployment and engineering</p>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="futuristic-card project-card scroll-reveal-fade">
+                        <div class="project-image">
+                            <!-- Dynamic decorative cyber background pattern -->
+                            <div class="cyber-pattern-bg">
+                                <i class="fa-solid fa-brain project-decor-icon"></i>
+                                <span class="decor-text font-code">01001001 01001110 01010100 01000101 01001100 01001100 01001001 01000111 01000101 01001110 01000011 01000101</span>
+                            </div>
+                            <span class="project-tag">AIML & RAG</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>AuraRAG: Academic Research Hub</h3>
+                            <p>An advanced semantic search pipeline using LlamaIndex and custom vector stores, allowing researchers to upload PDF papers and query them with contextual citations, mathematical formulas, and cross-reference validation.</p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">LlamaIndex</span>
+                                <span class="tech-tag">ChromaDB</span>
+                                <span class="tech-tag">OpenAI API</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link-btn" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+                                <a href="#" class="project-link-btn" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="futuristic-card project-card scroll-reveal-fade">
+                        <div class="project-image">
+                            <div class="cyber-pattern-bg blue-theme">
+                                <i class="fa-solid fa-feather project-decor-icon"></i>
+                                <span class="decor-text font-code">01010011 01010100 01001111 01010010 01011001 01010100 01000101 01001100 01001100 01001001 01001110 01000111</span>
+                            </div>
+                            <span class="project-tag">GenAI & Frontend</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>StoryFlow AI: Interactive Narrative</h3>
+                            <p>An interactive storytelling web application where readers make choices that dynamically alter the narrative and trigger real-time AI generation of illustration prompts and character dialog via Hugging Face API.</p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">HuggingFace API</span>
+                                <span class="tech-tag">CSS Grid</span>
+                                <span class="tech-tag">NodeJS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link-btn" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+                                <a href="#" class="project-link-btn" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="futuristic-card project-card scroll-reveal-fade">
+                        <div class="project-image">
+                            <div class="cyber-pattern-bg purple-theme">
+                                <i class="fa-solid fa-music project-decor-icon"></i>
+                                <span class="decor-text font-code">01000011 01010010 01000101 01000001 01010100 01001001 01010110 01001001 01010100 01011001</span>
+                            </div>
+                            <span class="project-tag">Neural Audio</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>MuseGen: ML Music Synthesis</h3>
+                            <p>A lightweight synthesizer and neural audio generator dashboard that produces simple customized background lo-fi soundscapes based on user parameters, using lightweight client-side machine learning templates.</p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">HTML5 Audio</span>
+                                <span class="tech-tag">MagentaJS</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Tailored Web Audio</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link-btn" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+                                <a href="#" class="project-link-btn" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section id="timeline" class="section-padding section-alt">
+            <div class="container">
+                <div class="section-header scroll-reveal-fade">
+                    <h2 class="section-title"><span class="logo-accent">//</span> Journey Timeline</h2>
+                    <p class="section-subtitle">Chronology of cognitive evolution</p>
+                </div>
+                
+                <div class="timeline-container">
+                    <div class="timeline-line-bar"></div>
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item scroll-reveal-fade">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date font-code">PHASE_01 // </div>
+                        <div class="timeline-card futuristic-card">
+                            <h3>Started Programming</h3>
+                            <p>Wrote the first lines of code. Discovered logic control loops, basic functions, and foundational programming logic using Python. Instant fascination with algorithms.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item scroll-reveal-fade">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date font-code">PHASE_02 // </div>
+                        <div class="timeline-card futuristic-card">
+                            <h3>Learning Web Development</h3>
+                            <p>Ventured into frontend engineering. Mastered responsive web structures (HTML/CSS), DOM manipulation with JavaScript, interactive design principles, and UI animations.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item scroll-reveal-fade">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date font-code">PHASE_03 // </div>
+                        <div class="timeline-card futuristic-card">
+                            <h3>Learning DSA</h3>
+                            <p>Deep dive into Data Structures and Algorithms. Learned sorting algorithms, trees, graphs, and dynamic programming, focusing on code optimization and performance engineering.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item scroll-reveal-fade">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date font-code">PHASE_04 // </div>
+                        <div class="timeline-card futuristic-card">
+                            <h3>Exploring Machine Learning</h3>
+                            <p>Crossed into the AI horizon. Explored regressions, classification trees, basic neural nets, PyTorch framework, and mathematical foundations behind learning models.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 5 -->
+                    <div class="timeline-item scroll-reveal-fade">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date font-code">PHASE_05 // </div>
+                        <div class="timeline-card futuristic-card">
+                            <h3>Building AI Projects</h3>
+                            <p>Synthesizing all tools to engineer GenAI applications, agentic workflows, RAG systems, and integrating intelligent APIs with robust, reactive modern web interfaces.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 6 -->
+                    <div class="timeline-item scroll-reveal-fade">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date font-code">PHASE_NEXT // Future</div>
+                        <div class="timeline-card futuristic-card highlight-future">
+                            <div class="glow-border"></div>
+                            <h3>Future AI Engineer</h3>
+                            <p>Pioneering the next level of cognitive software and building highly impactful AI systems at a top-tier global technology company. Continuous evolution in progress.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Creative Showcase Section -->
+        <section id="creative" class="section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal-fade">
+                    <h2 class="section-title"><span class="logo-accent">//</span> Digital Creativity Lab</h2>
+                    <p class="section-subtitle">Fusing machine intelligence with artistic storytelling</p>
+                </div>
+                
+                <div class="creative-grid">
+                    <!-- Story Telling Card -->
+                    <div class="futuristic-card creative-card scroll-reveal-fade" id="storyCard">
+                        <div class="creative-icon">
+                            <i class="fa-solid fa-feather-pointed"></i>
+                        </div>
+                        <h3>Creative & AI Generated Stories</h3>
+                        <p>Exploring the intersections of human narrative and artificial generation. Read through interactive stories generated by training nodes and curated by human storytelling.</p>
+                        <button class="btn btn-secondary btn-sm creative-action-btn"><i class="fa-solid fa-book-open"></i> Open Story Terminal</button>
+                    </div>
+
+                    <!-- AI Music Card -->
+                    <div class="futuristic-card creative-card scroll-reveal-fade" id="musicCard">
+                        <div class="creative-icon">
+                            <i class="fa-solid fa-music"></i>
+                        </div>
+                        <h3>AI Music & Synthesized Waves</h3>
+                        <p>Harnessing algorithmic wave patterns to formulate digital background soundtracks. Click to trigger live generative synthesizer tones combined with audio-wave graphics.</p>
+                        <button class="btn btn-secondary btn-sm creative-action-btn"><i class="fa-solid fa-play"></i> Initialize Synthesizer</button>
+                    </div>
+
+                    <!-- Digital Art Card -->
+                    <div class="futuristic-card creative-card scroll-reveal-fade" id="artCard">
+                        <div class="creative-icon">
+                            <i class="fa-solid fa-shapes"></i>
+                        </div>
+                        <h3>Digital Creativity Hub</h3>
+                        <p>An ongoing exploration of prompt engineering, custom fine-tuned image generation, vector art, UI mockups, and experimenting with procedural aesthetic generation.</p>
+                        <button class="btn btn-secondary btn-sm creative-action-btn"><i class="fa-solid fa-image"></i> View Art Canvas</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding section-alt">
+            <div class="container">
+                <div class="section-header scroll-reveal-fade">
+                    <h2 class="section-title"><span class="logo-accent">//</span> Establish Connection</h2>
+                    <p class="section-subtitle">Initialize a communication thread</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-info-container scroll-reveal-fade">
+                        <h3 class="gradient-text">Ready to Collaborate</h3>
+                        <p>Have an interesting project idea, startup concept, AI research opportunity, or just want to connect and chat about technology and innovation? Feel free to reach out using the coordinates below or submit the contact array.</p>
+                        
+                        <div class="contact-info-items">
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div class="info-text">
+                                    <span class="info-label">Signal (Phone)</span>
+                                    <a href="tel:+9814371132" class="info-val">9814371132</a>
+                                </div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="info-text">
+                                    <span class="info-label">Email Thread</span>
+                                    <a href="mailto:navkaur1524@gmail.com" class="info-val">navkaur1524@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="info-text">
+                                    <span class="info-label">Location Coordinates</span>
+                                    <span class="info-val">India // Active Anywhere Online</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links-container">
+                            <a href="https://github.com" target="_blank" rel="noopener" class="social-link-icon" aria-label="GitHub Profile">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link-icon" aria-label="LinkedIn Profile">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://twitter.com" target="_blank" rel="noopener" class="social-link-icon" aria-label="Twitter/X Profile">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container scroll-reveal-fade">
+                        <form id="contactForm" class="futuristic-card contact-form" action="#" method="POST">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="userName" class="font-code">INPUT: SENDER_NAME</label>
+                                    <input type="text" id="userName" name="name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="userEmail" class="font-code">INPUT: SENDER_EMAIL</label>
+                                    <input type="email" id="userEmail" name="email" placeholder="john@domain.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="messageSubject" class="font-code">INPUT: OBJECTIVE</label>
+                                <input type="text" id="messageSubject" name="subject" placeholder="Collaboration / Inquiry" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="userMessage" class="font-code">INPUT: PAYLOAD_MESSAGE</label>
+                                <textarea id="userMessage" name="message" rows="5" placeholder="State your objective details here..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="formSubmitBtn">
+                                <span class="btn-text"><i class="fa-solid fa-paper-plane"></i> TRANSMIT DATA</span>
+                                <span class="btn-loader hidden"><i class="fa-solid fa-spinner fa-spin"></i> TRANSMITTING...</span>
+                            </button>
+                            <div id="formFeedback" class="form-feedback-message hidden"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-brackets">[</span>Navpreet<span class="logo-dot">.</span>Kaur<span class="logo-brackets">]</span>
+                </a>
+                <p>Developing systems at the intersections of AI engineering, responsive web development, and digital entrepreneurship.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#timeline">Journey</a></li>
+                    <li><a href="#creative">Creativity</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-system">
+                <h4>System Status</h4>
+                <div class="footer-status-grid font-code">
+                    <p>SYSTEM: <span class="footer-status-online">ONLINE</span></p>
+                    <p>PORT: <span class="footer-port-active">443 // SECURE</span></p>
+                    <p>LOCAL_TIME: <span id="systemClock">--:--:--</span></p>
+                    <p>BUILD: <span class="footer-build">v2.4.12-PROD</span></p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Navpreet Kaur. All neural pathways reserved.</p>
+            <p>Designed for the future.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Story Modal -->
+    <div id="storyModal" class="modal-overlay">
+        <div class="modal-card futuristic-card">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-terminal font-code"></i> AI STORY_TERMINAL</h3>
+                <button class="modal-close" id="storyModalClose">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="story-terminal-output font-code" id="storyTerminalOutput">
+                    <p class="term-log">&gt; Connecting to creative-story-generator-v4...</p>
+                    <p class="term-log">&gt; Downloading story packet: "The Ghost in the Latent Space"</p>
+                    <p class="term-log">&gt; Decompressing neural weights...</p>
+                    <hr class="modal-divider">
+                    <div id="storyTypingContent" class="story-text">
+                        <!-- Story will be dynamically typed here -->
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary btn-sm" id="storyRegenBtn"><i class="fa-solid fa-arrows-rotate"></i> Regenerate Story</button>
+                <button class="btn btn-primary btn-sm" id="storyCloseBtn">Close Thread</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactive Synthesizer Modal -->
+    <div id="synthModal" class="modal-overlay">
+        <div class="modal-card futuristic-card">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-music"></i> ALGORITHMIC SYNTH_WAVES</h3>
+                <button class="modal-close" id="synthModalClose">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Control frequency pathways to generate realtime futuristic synth wave soundscapes directly in your browser.</p>
+                
+                <div class="synth-interface">
+                    <div class="canvas-visualizer-container">
+                        <canvas id="synthWaveformCanvas"></canvas>
+                        <div class="visualizer-status font-code">STATUS: SYNTHESIZING_AUDIO</div>
+                    </div>
+                    
+                    <div class="synth-controls">
+                        <div class="control-row">
+                            <label for="synthFreq" class="font-code">CARRIER_FREQ: <span id="freqVal">440Hz</span></label>
+                            <input type="range" id="synthFreq" min="110" max="880" step="1" value="440">
+                        </div>
+                        <div class="control-row">
+                            <label for="synthFilter" class="font-code">FILTER_RESONANCE: <span id="filterVal">50%</span></label>
+                            <input type="range" id="synthFilter" min="10" max="100" step="1" value="50">
+                        </div>
+                        <div class="control-row">
+                            <label class="font-code">WAVEFORM_TYPE</label>
+                            <div class="wave-type-selector">
+                                <button class="wave-type-btn active" data-type="sine">Sine</button>
+                                <button class="wave-type-btn" data-type="sawtooth">Saw</button>
+                                <button class="wave-type-btn" data-type="square">Square</button>
+                                <button class="wave-type-btn" data-type="triangle">Triangle</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary btn-sm" id="synthPlayToggle"><i class="fa-solid fa-play"></i> START SYNTHESIZER</button>
+                <button class="btn btn-secondary btn-sm" id="synthCloseBtn">Stop & Exit</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactive Art Canvas Modal -->
+    <div id="artModal" class="modal-overlay">
+        <div class="modal-card futuristic-card">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-image"></i> PROCEDURAL ART CANVAS</h3>
+                <button class="modal-close" id="artModalClose">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Interact with custom mathematical matrices to render real-time generative designs from the latent grid.</p>
+                <div class="art-canvas-container">
+                    <canvas id="proceduralArtCanvas" width="500" height="300"></canvas>
+                </div>
+                <div class="art-controls font-code">
+                    <button class="btn btn-secondary btn-sm" id="artRegenBtn"><i class="fa-solid fa-shuffle"></i> Randomize Seed</button>
+                    <div class="art-status">GRID_SEED: <span id="artSeedVal">0xDEADC0DE</span></div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary btn-sm" id="artCloseBtn">Exit Canvas</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
